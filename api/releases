@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "android": {
+    "version": "0.6.13",
+    "versionCode": 17,
+    "channel": "test",
+    "filename": "0.6.13.apk",
+    "sizeBytes": 44754849,
+    "sha256": "27cfaaf5076ecd882ffed75cab46a036cabbc6e2ced04352a361284dcb4e6b5f",
+    "publishedAt": "2026-12-02T17:04:50.529Z",
+    "url": "https://115.159.39.250/download/releases/0.6.13.apk",
+    "absolute": true
+  }
+}

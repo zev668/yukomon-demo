@@ -1,0 +1,17 @@
+{
+  "productName": "鱼可梦 Yukomon",
+  "appId": "com.yukomon.app",
+  "releaseStatus": "draft",
+  "domain": "yukomon.cn",
+  "operator": {
+    "name": "余子文",
+    "email": "2438866020@qq.com"
+  },
+  "filing": {
+    "website": "",
+    "app": "",
+    "publicSecurity": ""
+  },
+  "appStoreUrl": "",
+  "privacyUpdatedAt": "2026-10-26"
+}
