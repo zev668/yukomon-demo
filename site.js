@@ -118,7 +118,7 @@
   const qr = $('[data-qr]');
   if (device.desktop && qr) {
     const img = $('[data-qr-img]');
-    img.src = '/qr.svg';
+    img.src = './qr.svg';
     const actions = $('[data-actions]');
     const root = $('[data-download-root]');
     let pointerInside = false;
@@ -166,7 +166,7 @@
   }
 
   try {
-    const response = await fetch('/api/releases', { credentials: 'omit', signal: AbortSignal.timeout(15000) });
+    const response = await fetch('./api/releases', { credentials: 'omit', signal: AbortSignal.timeout(15000) });
     if (!response.ok) throw new Error();
     const release = await response.json();
     if ($('[data-status]')) {

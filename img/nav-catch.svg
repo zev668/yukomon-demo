@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges">
-  <title>Publish Catch</title>
-  <path fill-rule="evenodd" d="M8 2H16V4H18V6H20V8H22V18H20V20H4V18H2V8H4V6H6V4H8ZM8 6V8H4V18H20V8H16V6Z"/>
-  <path fill-rule="evenodd" d="M10 8H14V10H16V14H14V16H10V14H8V10H10ZM10 10V14H14V10Z"/>
-  <path d="M18 8H20V10H18Z"/>
-</svg>
