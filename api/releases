@@ -1,13 +1,39 @@
 {
   "schemaVersion": 1,
+  "productName": "鱼可梦 Yukomon",
+  "releaseStatus": "draft",
+  "site": {
+    "domain": "yukomon.cn",
+    "operator": {
+      "name": "余子文",
+      "email": "2438866020@qq.com"
+    },
+    "filing": {
+      "website": "",
+      "app": "",
+      "publicSecurity": ""
+    },
+    "privacyUpdatedAt": "2026-10-26"
+  },
+  "readiness": {
+    "productionReady": false,
+    "missing": [
+      "网站 ICP 备案号",
+      "App 备案号"
+    ]
+  },
   "android": {
+    "available": true,
     "version": "0.6.13",
     "versionCode": 17,
     "channel": "test",
-    "filename": "0.6.13.apk",
     "sizeBytes": 44754849,
     "sha256": "27cfaaf5076ecd882ffed75cab46a036cabbc6e2ced04352a361284dcb4e6b5f",
-    "publishedAt": "2026-12-02T17:04:50.529Z",
-    "url": "https://115.159.39.250/download/releases/0.6.13.apk"
+    "url": "https://115.159.39.250/download/releases/0.6.13.apk",
+    "publishedAt": "2026-12-02T17:04:50.529Z"
+  },
+  "ios": {
+    "available": false,
+    "appStoreUrl": null
   }
 }
